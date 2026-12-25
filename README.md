@@ -3,8 +3,8 @@
 A full-stack, role-based IT Service Desk web application built with **FastAPI**, **PostgreSQL (Neon)**, **React + Tailwind CSS**, and **Gemini AI**. Designed around enterprise IT workflows including Role-Based Access Control (RBAC), least-loaded agent routing, SLA breach tracking, ACID-compliant audit trails, and resilient AI auto-triage.
 
 ## Live Demo
-* **Frontend (Vercel):** `PASTE_YOUR_VERCEL_URL_HERE`
-* **Backend API Docs (Render Swagger):** `PASTE_YOUR_RENDER_URL_HERE/docs`
+* **Frontend (Vercel):** `https://resolvedesk-ai-x36h.onrender.com`
+* **Backend API Docs (Render Swagger):** `https://resolvedesk-ai-x36h.onrender.com/docs`
 
 ### Demo Credentials (1-Click Login Supported on UI)
 | Role | Email | Password | Permissions |
